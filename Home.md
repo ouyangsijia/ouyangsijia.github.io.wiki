@@ -1,6 +1,10 @@
 # Welcome to the ouyangsijia.github.io wiki!
 ## My First Pages
 
+我是**加粗**
+我是_斜体_
+> 我是引用
+
 | 左对齐标题 | 右对齐标题 | 居中对齐标题 |
 | :------| ------: | :------: |
 | 短文本 | 中等文本 | 稍微长一点的文本 |
